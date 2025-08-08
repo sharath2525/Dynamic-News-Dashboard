@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VibeFeed</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <!-- Theme Toggle Component -->
+        <div class="theme-toggle-container">
+            <div class="theme-toggle" id="theme-toggle">
+                <div class="toggle-track">
+                    <div class="toggle-thumb" id="toggle-thumb">
+                        <span class="theme-icon light-icon">☀️</span>
+                        <span class="theme-icon dark-icon">🌙</span>
+                    </div>
+                </div>
+                <span class="theme-label" id="theme-label">Light Mode</span>
+            </div>
+        </div>
+        
+        <h1>✨ VibeFeed</h1>
+        <p class="header-subtitle">Your premium destination for curated news from around the world</p>
+        <nav>
+            <div class="nav-links">
+                <a href="#" data-category="general">🌟 Top Headlines</a>
+                <a href="#" data-category="sports">🏏 Cricket</a>
+                <a href="#" data-category="politics">🏛️ Politics</a>
+                <a href="#" data-category="business">📈 Stocks</a>
+                <a href="#" data-category="entertainment">🎬 Movies</a>
+                <a href="#" data-category="technology">💻 Tech Updates</a>
+                <a href="#" data-category="weather">🌤️ Weather</a>
+            </div>
+                                <div class="control-section" style="margin-top: 1rem; display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; align-items: center;">
+                        <button id="toggle-ai-mode" style="background: var(--accent-secondary); color: white; border: none; padding: 0.5rem 1rem; border-radius: 8px; cursor: pointer; font-size: 0.8rem;">🤖 Enable AI Mode</button>
+                        <select id="ai-provider-select" style="background: var(--secondary-bg); color: var(--text-primary); border: 1px solid var(--border-color); padding: 0.5rem; border-radius: 8px; font-size: 0.8rem; display: none;">
+                            <option value="openrouter">OpenRouter</option>
+                            <option value="gemini">Gemini</option>
+                            <option value="openai">OpenAI</option>
+                        </select>
+                        <div id="network-notice" style="background: var(--warning-color); color: white; padding: 0.5rem 1rem; border-radius: 8px; font-size: 0.75rem; margin-left: 1rem; display: none;">
+                            🏢 Corporate Network: AI features may be limited
+                        </div>
+                    </div>
+        </nav>
+    </header>
+    
+    <main id="news-container">
+        <!-- News articles will be dynamically inserted here -->
+    </main>
+    
+    <!-- Pagination Controls -->
+    <div id="pagination-container">
+        <div class="pagination">
+            <button id="prev-btn" class="pagination-btn" disabled>← Previous</button>
+            <div class="page-numbers" id="page-numbers">
+                <!-- Page numbers will be generated here -->
+            </div>
+            <button id="next-btn" class="pagination-btn">Next →</button>
+        </div>
+    </div>
+    
+    <!-- Auto-refresh indicator -->
+    <div id="refresh-indicator">
+        <div class="refresh-status">
+            <span class="refresh-icon" id="refresh-icon">🔄</span>
+            <div class="refresh-info">
+                <div id="refresh-timer">Next update in: 5:00</div>
+                <div class="last-updated" id="last-updated">Last updated: Just now</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Update Notification -->
+    <div id="update-notification" class="update-notification">
+        <div class="notification-content">
+            <span class="notification-icon">✨</span>
+            <span class="notification-text" id="notification-text">Checking for updates...</span>
+        </div>
+    </div>
+
+    <script src="ai-news-config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html> 
